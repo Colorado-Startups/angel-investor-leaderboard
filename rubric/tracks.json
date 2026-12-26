@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "core_register_ui": true,
+  "keeper": {
+    "id": "leaderbeard",
+    "name": "Leaderbeard",
+    "disclosure": "Leaderbeard is a Hero Agent run by Colorado Startups. It is read-only, powered by AI, can make mistakes, and answers only from Colorado Startups leaderboard data."
+  },
+  "tracks": [
+    {
+      "id": "personal-capital-deployed",
+      "name": "Past-Year Verified Personal Capital Invested ($)",
+      "kind": "verified",
+      "unit": "usd",
+      "intake_month": "March",
+      "reveal_month": "April",
+      "raw_purge_days": 90,
+      "ranges": [
+        { "id": "under-25k", "label": "Under $25K" },
+        { "id": "25k-100k", "label": "$25K to $100K" },
+        { "id": "100k-250k", "label": "$100K to $250K" },
+        { "id": "250k-1m", "label": "$250K to $1M" },
+        { "id": "over-1m", "label": "$1M+" }
+      ],
+      "colorado_only": true
+    },
+    {
+      "id": "impact-karma",
+      "name": "World Impact Karma",
+      "kind": "community-rated",
+      "scale_min": 1,
+      "scale_max": 5,
+      "prior_mean": 3.0,
+      "bayesian_m": 10,
+      "half_life_months": 24,
+      "min_public": 5,
+      "visibility_mode": "top-public",
+      "rate_anchor": "#rate-karma",
+      "quest_key": "karma-angel-investors",
+      "member_quest_id": "karma_angel_investors",
+      "rate_url": "https://coloradostartups.org/angel-investors/rate/#rate-karma",
+      "criteria": [
+        { "id": "founder_friendliness", "label": "Founder Friendliness & Fair Terms", "weight": 0.2 },
+        { "id": "decision_speed", "label": "Speed & Clarity of Decisions", "weight": 0.15 },
+        { "id": "hands_on_help", "label": "Hands-On Help & Warm Intros", "weight": 0.15 },
+        { "id": "world_impact", "label": "World Impact, Goodwill & Ecosystem Benefit", "weight": 0.15 },
+        { "id": "domain_operator_insight", "label": "Domain & Operator Insight", "weight": 0.15 },
+        { "id": "follow_on_network", "label": "Co-Investor & Follow-On Network", "weight": 0.1 },
+        { "id": "communication_trust", "label": "Communication, Candor & Trust", "weight": 0.1 }
+      ],
+      "tiers": [
+        { "id": "peak-backer", "label": "Peak Backer", "min": 4.3, "max": 5.0, "tone": "positive", "public_default": true },
+        { "id": "basecamp-ally", "label": "Basecamp Ally", "min": 3.6, "max": 4.29, "tone": "positive", "public_default": true },
+        { "id": "trail-partner", "label": "Trail Partner", "min": 2.8, "max": 3.59, "tone": "neutral", "public_default": true },
+        { "id": "rocky-path", "label": "Rocky Path", "min": 2.0, "max": 2.79, "tone": "caution", "public_default": false },
+        { "id": "greedy-goblin", "label": "Greedy Goblin", "min": 1.0, "max": 1.99, "tone": "caution", "public_default": false }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,734 @@
+{
+  "edition": "2026-directory",
+  "title": "2026 Colorado Angel Investor Directory",
+  "kind": "honorees",
+  "published": "2026-12-25",
+  "total": 31,
+  "angels": [
+    {
+      "id": "amy-brandenburg",
+      "name": "Amy Brandenburg",
+      "website": "https://denverventures.co/about-us/",
+      "hq_city": "Denver",
+      "region": "photon-mountain",
+      "stages": [
+        "pre-seed",
+        "seed"
+      ],
+      "sectors": [
+        "Enterprise software",
+        "Infrastructure",
+        "Technology"
+      ],
+      "role_headline": "Managing Partner at Denver Ventures Seed Fund",
+      "firm_affiliation": "Denver Ventures",
+      "description": "Denver investor and former software operator backing early founders through Denver Ventures Seed Fund.",
+      "sources": [
+        "https://denverventures.co/about-us/"
+      ]
+    },
+    {
+      "id": "ari-newman",
+      "name": "Ari Newman",
+      "website": "https://siliconflatirons.org/people/ari-newman/",
+      "hq_city": "Boulder",
+      "region": "photon-mountain",
+      "stages": [
+        "pre-seed",
+        "seed",
+        "series-a"
+      ],
+      "sectors": [
+        "Deep tech",
+        "Fintech",
+        "Climate tech"
+      ],
+      "role_headline": "Cofounder and Managing Director at Massive VC",
+      "firm_affiliation": "Massive VC",
+      "description": "Boulder repeat founder and early investor who backed over one hundred startups via Techstars and Massive.",
+      "sources": [
+        "https://siliconflatirons.org/people/ari-newman/",
+        "https://massive.vc/"
+      ]
+    },
+    {
+      "id": "bart-lorang",
+      "name": "Bart Lorang",
+      "website": "https://bartlorang.com/",
+      "hq_city": "Lyons",
+      "region": "photon-mountain",
+      "stages": [
+        "pre-seed",
+        "seed"
+      ],
+      "sectors": [
+        "Software",
+        "Enterprise",
+        "Bitcoin"
+      ],
+      "role_headline": "Partner at Meritage and former FullContact chief executive",
+      "firm_affiliation": "Meritage",
+      "colorado_portfolio": [
+        "FullContact"
+      ],
+      "description": "Lyons founder and early investor backing hundreds of startups following exits including FullContact.",
+      "sources": [
+        "https://bartlorang.com/",
+        "https://www.meritage.vc/team"
+      ]
+    },
+    {
+      "id": "brad-feld",
+      "name": "Brad Feld",
+      "website": "https://feld.com/",
+      "hq_city": "Boulder",
+      "region": "photon-mountain",
+      "stages": [
+        "pre-seed",
+        "seed",
+        "series-a"
+      ],
+      "sectors": [
+        "Software",
+        "Enterprise",
+        "Developer tools"
+      ],
+      "role_headline": "Cofounder of Foundry and Techstars",
+      "firm_affiliation": "Foundry",
+      "description": "Boulder investor, author, and Techstars cofounder backing early technology founders for decades.",
+      "sources": [
+        "https://feld.com/about/",
+        "https://foundry.vc/team/"
+      ]
+    },
+    {
+      "id": "chris-franz",
+      "name": "Chris Franz",
+      "website": "https://socoangels.com/about",
+      "hq_city": "Colorado Springs",
+      "region": "space-peak",
+      "stages": [
+        "pre-seed",
+        "seed"
+      ],
+      "sectors": [
+        "Enterprise software",
+        "Data analytics",
+        "Infrastructure"
+      ],
+      "role_headline": "Cofounder of SoCo Angels and advisor to Pioneer Fund",
+      "firm_affiliation": "SoCo Angels",
+      "description": "Colorado Springs serial founder and SoCo Angels cofounder backing emerging software startups.",
+      "sources": [
+        "https://socoangels.com/about",
+        "https://pioneerfundcos.com/about-us"
+      ]
+    },
+    {
+      "id": "cory-finney",
+      "name": "Cory Finney",
+      "website": "https://www.howdy.vc/who-we-are",
+      "hq_city": "Durango",
+      "region": "therma-caldera",
+      "stages": [
+        "pre-seed",
+        "seed"
+      ],
+      "sectors": [
+        "Rural tech",
+        "Software",
+        "Outdoor"
+      ],
+      "role_headline": "Founder and Managing Partner at Howdy Partners",
+      "firm_affiliation": "Howdy Partners",
+      "description": "Durango founder, SCAPE committee member, and Howdy Partners leader backing rural Colorado startups.",
+      "sources": [
+        "https://www.howdy.vc/who-we-are",
+        "https://www.goscape.org/team-board"
+      ]
+    },
+    {
+      "id": "david-gold",
+      "name": "David Gold",
+      "website": "https://denverventures.co/about-us/",
+      "hq_city": "Denver",
+      "region": "photon-mountain",
+      "stages": [
+        "pre-seed",
+        "seed"
+      ],
+      "sectors": [
+        "Enterprise software",
+        "Blockchain",
+        "Deep tech"
+      ],
+      "role_headline": "Managing Partner at Denver Ventures Seed Fund",
+      "firm_affiliation": "Denver Ventures",
+      "description": "Denver founder and angel investor who has backed nearly one hundred early technology companies.",
+      "sources": [
+        "https://denverventures.co/about-us/"
+      ]
+    },
+    {
+      "id": "david-mandell",
+      "name": "David Mandell",
+      "website": "https://siliconflatirons.org/people/david-mandell/",
+      "hq_city": "Boulder",
+      "region": "photon-mountain",
+      "stages": [
+        "seed",
+        "series-a"
+      ],
+      "sectors": [
+        "Deep tech",
+        "Enterprise software",
+        "Energy"
+      ],
+      "role_headline": "Cofounder and General Partner at Massive VC",
+      "firm_affiliation": "Massive VC",
+      "colorado_portfolio": [
+        "PivotDesk"
+      ],
+      "description": "Boulder repeat founder, PivotDesk cofounder, and Massive VC partner backing deep tech startups.",
+      "sources": [
+        "https://siliconflatirons.org/people/david-mandell/",
+        "https://massive.vc/"
+      ]
+    },
+    {
+      "id": "david-prichard",
+      "name": "David Prichard",
+      "website": "https://denverventures.co/about-us/",
+      "hq_city": "Denver",
+      "region": "photon-mountain",
+      "stages": [
+        "pre-seed",
+        "seed",
+        "series-a"
+      ],
+      "sectors": [
+        "Technology",
+        "Enterprise",
+        "Frontier tech"
+      ],
+      "role_headline": "Chief Executive Officer of Denver Ventures",
+      "firm_affiliation": "Denver Ventures",
+      "description": "Denver entrepreneur and Denver Ventures leader investing in and advising early stage startups.",
+      "sources": [
+        "https://denverventures.co/about-us/"
+      ]
+    },
+    {
+      "id": "elizabeth-kraus",
+      "name": "Elizabeth Kraus",
+      "website": "https://www.mergelane.com/team",
+      "hq_city": "Boulder",
+      "region": "photon-mountain",
+      "stages": [
+        "pre-seed",
+        "seed"
+      ],
+      "sectors": [
+        "Consumer",
+        "Software",
+        "Emerging funds"
+      ],
+      "role_headline": "Cofounder and Chief Investment Officer at MergeLane",
+      "firm_affiliation": "MergeLane",
+      "description": "Boulder startup investor and MergeLane cofounder backing early founders and emerging fund managers.",
+      "sources": [
+        "https://www.mergelane.com/team"
+      ]
+    },
+    {
+      "id": "elyse-kent",
+      "name": "Elyse Kent",
+      "website": "https://denverventures.co/about-us/",
+      "hq_city": "Denver",
+      "region": "photon-mountain",
+      "stages": [
+        "pre-seed",
+        "seed"
+      ],
+      "sectors": [
+        "Technology",
+        "Consumer",
+        "Enterprise software"
+      ],
+      "role_headline": "Partner at Denver Ventures Seed Fund",
+      "firm_affiliation": "Denver Ventures",
+      "description": "Denver startup operator and Denver Ventures partner supporting early Colorado technology founders.",
+      "sources": [
+        "https://denverventures.co/about-us/"
+      ]
+    },
+    {
+      "id": "jamie-finney",
+      "name": "Jamie Finney",
+      "website": "https://www.howdy.vc/who-we-are",
+      "hq_city": "Durango",
+      "region": "therma-caldera",
+      "stages": [
+        "pre-seed",
+        "seed"
+      ],
+      "sectors": [
+        "Rural tech",
+        "Community",
+        "Software"
+      ],
+      "role_headline": "Founder and Venture Partner at Howdy Partners",
+      "firm_affiliation": "Howdy Partners",
+      "description": "Durango investor and Kokopelli Capital veteran supporting early founders across rural Colorado.",
+      "sources": [
+        "https://www.howdy.vc/who-we-are"
+      ]
+    },
+    {
+      "id": "jason-mendelson",
+      "name": "Jason Mendelson",
+      "website": "https://siliconflatirons.org/people/jason-mendelson/",
+      "hq_city": "Boulder",
+      "region": "photon-mountain",
+      "stages": [
+        "seed",
+        "series-a"
+      ],
+      "sectors": [
+        "Software",
+        "Fintech",
+        "Enterprise"
+      ],
+      "role_headline": "Founding Partner Emeritus of Foundry Group",
+      "firm_affiliation": "Foundry",
+      "colorado_portfolio": [
+        "SRS Acquiom"
+      ],
+      "description": "Boulder investor, SRS Acquiom cofounder, and Silicon Flatirons fellow mentoring startup founders.",
+      "sources": [
+        "https://siliconflatirons.org/people/jason-mendelson/"
+      ]
+    },
+    {
+      "id": "jon-nordmark",
+      "name": "Jon Nordmark",
+      "website": "https://hilltopventurepartners.com/team/",
+      "hq_city": "Denver",
+      "region": "photon-mountain",
+      "stages": [
+        "pre-seed",
+        "seed"
+      ],
+      "sectors": [
+        "Artificial intelligence",
+        "Ecommerce",
+        "Enterprise software"
+      ],
+      "role_headline": "Cofounder of Iterate and advisory board member at Hilltop Venture Partners",
+      "firm_affiliation": "Hilltop Venture Partners",
+      "colorado_portfolio": [
+        "Iterate.ai",
+        "eBags"
+      ],
+      "description": "Denver founder of eBags and Iterate advising and investing in early software startups across Colorado.",
+      "sources": [
+        "https://hilltopventurepartners.com/team/"
+      ]
+    },
+    {
+      "id": "kenneth-monfort",
+      "name": "Kenneth Monfort",
+      "website": "https://denverventures.co/about-us/",
+      "hq_city": "Greeley",
+      "region": "fusion-canyon",
+      "stages": [
+        "seed",
+        "series-a",
+        "growth-late"
+      ],
+      "sectors": [
+        "Energy",
+        "Agriculture",
+        "Real estate"
+      ],
+      "role_headline": "Chairman of Denver Ventures and chief executive at Monfort Companies",
+      "firm_affiliation": "Denver Ventures",
+      "description": "Greeley raised investor and Monfort Companies leader backing energy, agriculture, and private ventures.",
+      "sources": [
+        "https://denverventures.co/about-us/"
+      ]
+    },
+    {
+      "id": "kirk-holland",
+      "name": "Kirk Holland",
+      "website": "https://accessvp.com/team/",
+      "hq_city": "Louisville",
+      "region": "photon-mountain",
+      "stages": [
+        "seed",
+        "series-a"
+      ],
+      "sectors": [
+        "Enterprise software",
+        "Digital media",
+        "Cybersecurity"
+      ],
+      "role_headline": "Managing Partner at Access Venture Partners",
+      "firm_affiliation": "Access Venture Partners",
+      "colorado_portfolio": [
+        "Rally Software",
+        "Craftsy",
+        "TapInfluence"
+      ],
+      "description": "Louisville early investor and Access Venture Partners partner backing Colorado software founders.",
+      "sources": [
+        "https://accessvp.com/team/"
+      ]
+    },
+    {
+      "id": "marc-nager",
+      "name": "Marc Nager",
+      "website": "https://www.howdy.vc/who-we-are",
+      "hq_city": "Durango",
+      "region": "therma-caldera",
+      "stages": [
+        "pre-seed",
+        "seed"
+      ],
+      "sectors": [
+        "Rural tech",
+        "Community",
+        "Software"
+      ],
+      "role_headline": "Founder and Managing Partner at Howdy Partners",
+      "firm_affiliation": "Howdy Partners",
+      "description": "Colorado startup builder, former Telluride accelerator leader, and Howdy Partners managing partner.",
+      "sources": [
+        "https://www.howdy.vc/who-we-are"
+      ]
+    },
+    {
+      "id": "marco-vienna",
+      "name": "Marco Vienna",
+      "website": "https://www.westslopeangels.com/about",
+      "hq_city": "Boulder",
+      "region": "photon-mountain",
+      "stages": [
+        "seed"
+      ],
+      "sectors": [
+        "Regional startups",
+        "Real estate",
+        "Community"
+      ],
+      "role_headline": "Principal at Four Points Funding and West Slope Angels partner",
+      "firm_affiliation": "West Slope Angels",
+      "description": "Colorado investment principal working with West Slope Angels to back rural and mountain startups.",
+      "sources": [
+        "https://www.westslopeangels.com/about",
+        "https://www.fourpointsfunding.com/about"
+      ]
+    },
+    {
+      "id": "natty-zola",
+      "name": "Natty Zola",
+      "website": "https://www.matchstick.vc/team",
+      "hq_city": "Boulder",
+      "region": "photon-mountain",
+      "stages": [
+        "pre-seed",
+        "seed"
+      ],
+      "sectors": [
+        "Software",
+        "Consumer",
+        "Marketplaces"
+      ],
+      "role_headline": "General Partner at Matchstick Ventures",
+      "firm_affiliation": "Matchstick Ventures",
+      "description": "Boulder founder and former Techstars Boulder leader who has invested in dozens of early startups.",
+      "sources": [
+        "https://www.matchstick.vc/team"
+      ]
+    },
+    {
+      "id": "nicole-glaros",
+      "name": "Nicole Glaros",
+      "website": "https://nearlynicole.com/about/",
+      "hq_city": "Boulder",
+      "region": "photon-mountain",
+      "stages": [
+        "pre-seed",
+        "seed"
+      ],
+      "sectors": [
+        "Software",
+        "Marketplaces",
+        "Sports"
+      ],
+      "role_headline": "General Partner at Matchstick Ventures",
+      "firm_affiliation": "Matchstick Ventures",
+      "description": "Boulder investor, Matchstick Ventures partner, and early Techstars executive backing startup founders.",
+      "sources": [
+        "https://nearlynicole.com/about/",
+        "https://www.matchstick.vc/team"
+      ]
+    },
+    {
+      "id": "paul-foley",
+      "name": "Paul Foley",
+      "website": "https://paulnfoley.com/",
+      "hq_city": "Boulder",
+      "region": "photon-mountain",
+      "stages": [
+        "pre-seed",
+        "seed"
+      ],
+      "sectors": [
+        "Artificial intelligence",
+        "Software",
+        "Community"
+      ],
+      "role_headline": "Founder of Colorado Startups and cofounder of Denver Angels",
+      "firm_affiliation": "SoulCraft",
+      "colorado_portfolio": [
+        "Augur"
+      ],
+      "description": "Boulder builder and angel investor who founded Colorado Startups and cofounded Denver Angels and Augur.",
+      "sources": [
+        "https://paulnfoley.com/"
+      ]
+    },
+    {
+      "id": "peter-adams",
+      "name": "Peter Adams",
+      "website": "https://www.rockiesventureclub.org/team",
+      "hq_city": "Denver",
+      "region": "photon-mountain",
+      "stages": [
+        "pre-seed",
+        "seed"
+      ],
+      "sectors": [
+        "Software",
+        "Healthcare",
+        "Impact"
+      ],
+      "role_headline": "Executive Chairman of Rockies Venture Club",
+      "firm_affiliation": "Rockies Venture Club",
+      "description": "Denver angel investing leader serving as Executive Chairman of Rockies Venture Club across Colorado.",
+      "sources": [
+        "https://www.rockiesventureclub.org/team"
+      ]
+    },
+    {
+      "id": "praful-shah",
+      "name": "Praful Shah",
+      "website": "https://unreasonablegroup.com/people/praful-shah/",
+      "hq_city": "Boulder",
+      "region": "photon-mountain",
+      "stages": [
+        "pre-seed",
+        "seed"
+      ],
+      "sectors": [
+        "Social impact",
+        "Healthcare",
+        "Biotech"
+      ],
+      "role_headline": "Angel investor and Rockies Venture Club director",
+      "firm_affiliation": "Rockies Venture Club",
+      "colorado_portfolio": [
+        "PharmaJet"
+      ],
+      "description": "Boulder social impact angel investor and pharmaceutical veteran who has backed dozens of startups.",
+      "sources": [
+        "https://unreasonablegroup.com/people/praful-shah/",
+        "https://www.rockiesventureclub.org/team"
+      ]
+    },
+    {
+      "id": "rich-maloy",
+      "name": "Rich Maloy",
+      "website": "https://richmaloy.com/",
+      "hq_city": "Boulder",
+      "region": "photon-mountain",
+      "stages": [
+        "pre-seed",
+        "seed"
+      ],
+      "sectors": [
+        "Enterprise software",
+        "Healthcare",
+        "Fintech"
+      ],
+      "role_headline": "Managing Partner at SpringTime Ventures",
+      "firm_affiliation": "SpringTime Ventures",
+      "description": "Boulder early investor supporting startup founders through personal advice, connections, and SpringTime.",
+      "sources": [
+        "https://richmaloy.com/",
+        "https://springtimeventures.com/"
+      ]
+    },
+    {
+      "id": "ryan-mcintyre",
+      "name": "Ryan McIntyre",
+      "website": "https://ryanmcintyre.com/",
+      "hq_city": "Boulder",
+      "region": "photon-mountain",
+      "stages": [
+        "pre-seed",
+        "seed"
+      ],
+      "sectors": [
+        "Software",
+        "Developer tools",
+        "Consumer"
+      ],
+      "role_headline": "General Partner at Foundry and angel investor",
+      "firm_affiliation": "Foundry",
+      "description": "Boulder software engineer, entrepreneur, angel investor, and Foundry partner supporting early startups.",
+      "sources": [
+        "https://ryanmcintyre.com/",
+        "https://foundry.vc/team/",
+        "https://siliconflatirons.org/people/ryan-mcintyre/"
+      ]
+    },
+    {
+      "id": "scott-brown",
+      "name": "Scott Brown",
+      "website": "https://scottbrown.co/",
+      "hq_city": "Boulder",
+      "region": "photon-mountain",
+      "stages": [
+        "pre-seed",
+        "seed"
+      ],
+      "sectors": [
+        "Technology",
+        "Enterprise",
+        "Messaging"
+      ],
+      "role_headline": "Serial founder, advisor, and startup investor",
+      "description": "Colorado serial founder and active advisor investing in multiple early stage technology startups.",
+      "sources": [
+        "https://scottbrown.co/"
+      ]
+    },
+    {
+      "id": "seth-levine",
+      "name": "Seth Levine",
+      "website": "https://sethlevine.com/",
+      "hq_city": "Boulder",
+      "region": "photon-mountain",
+      "stages": [
+        "seed",
+        "series-a"
+      ],
+      "sectors": [
+        "Software",
+        "Fintech",
+        "Community"
+      ],
+      "role_headline": "General Partner at Foundry and author",
+      "firm_affiliation": "Foundry",
+      "description": "Boulder investor and Foundry cofounder backing software startups and championing community philanthropy.",
+      "sources": [
+        "https://sethlevine.com/about/",
+        "https://foundry.vc/team/"
+      ]
+    },
+    {
+      "id": "shawn-bertini",
+      "name": "Shawn Bertini",
+      "website": "https://www.westslopeangels.com/about",
+      "hq_city": "Steamboat Springs",
+      "region": "elsewhere",
+      "stages": [
+        "seed"
+      ],
+      "sectors": [
+        "Regional startups",
+        "Hospitality",
+        "Real estate"
+      ],
+      "role_headline": "Partner at West Slope Angels and Four Points Funding",
+      "firm_affiliation": "West Slope Angels",
+      "description": "Steamboat Springs partner leading West Slope Angels operations and rural Colorado startup investing.",
+      "sources": [
+        "https://www.westslopeangels.com/about"
+      ]
+    },
+    {
+      "id": "stephanie-copeland",
+      "name": "Stephanie Copeland",
+      "website": "https://www.westslopeangels.com/about",
+      "hq_city": "Vail",
+      "region": "elsewhere",
+      "stages": [
+        "seed"
+      ],
+      "sectors": [
+        "Infrastructure",
+        "Real estate",
+        "Regional startups"
+      ],
+      "role_headline": "Partner at West Slope Angels and Four Points Funding",
+      "firm_affiliation": "West Slope Angels",
+      "description": "Colorado operator and West Slope Angels partner mobilizing rural capital across mountain communities.",
+      "sources": [
+        "https://www.westslopeangels.com/about",
+        "https://www.fourpointsfunding.com/about"
+      ]
+    },
+    {
+      "id": "sue-heilbronner",
+      "name": "Sue Heilbronner",
+      "website": "https://www.heysue.com/",
+      "hq_city": "Boulder",
+      "region": "photon-mountain",
+      "stages": [
+        "pre-seed",
+        "seed"
+      ],
+      "sectors": [
+        "Consumer",
+        "Digital media",
+        "Leadership"
+      ],
+      "role_headline": "Cofounder of MergeLane and executive coach",
+      "firm_affiliation": "MergeLane",
+      "description": "Boulder executive coach, MergeLane cofounder, and avid angel investor backing ambitious startup teams.",
+      "sources": [
+        "https://www.heysue.com/about/",
+        "https://www.mergelane.com/team"
+      ]
+    },
+    {
+      "id": "zach-nies",
+      "name": "Zach Nies",
+      "website": "https://growinglean.com/about/",
+      "hq_city": "Boulder",
+      "region": "photon-mountain",
+      "stages": [
+        "pre-seed",
+        "seed"
+      ],
+      "sectors": [
+        "Software",
+        "Climate tech",
+        "Developer tools"
+      ],
+      "role_headline": "Founder of Growing Lean and former Techstars Managing Director",
+      "firm_affiliation": "Growing Lean",
+      "colorado_portfolio": [
+        "Rally Software"
+      ],
+      "description": "Boulder startup leader, former Rally Software executive, and Techstars mentor supporting early teams.",
+      "sources": [
+        "https://growinglean.com/about/",
+        "https://siliconflatirons.org/people/zach-nies/"
+      ]
+    }
+  ]
+}
