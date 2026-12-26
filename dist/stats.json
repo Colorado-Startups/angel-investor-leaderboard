@@ -1,19 +1,16 @@
 {
   "edition": "2026-directory",
   "kind": "honorees",
-  "total": 31,
+  "total": 17,
   "by_region": {
-    "elsewhere": 2,
-    "fusion-canyon": 1,
-    "photon-mountain": 24,
-    "space-peak": 1,
-    "therma-caldera": 3
+    "elsewhere": 1,
+    "photon-mountain": 15,
+    "space-peak": 1
   },
   "by_stage": {
-    "growth-late": 1,
-    "pre-seed": 23,
-    "seed": 31,
-    "series-a": 8
+    "pre-seed": 16,
+    "seed": 17,
+    "series-a": 2
   },
   "tracks": [
     "personal-capital-deployed",

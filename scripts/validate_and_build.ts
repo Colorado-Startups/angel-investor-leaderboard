@@ -60,6 +60,7 @@ export interface AngelRecord {
   sectors: string[];
   role_headline?: string;
   firm_affiliation?: string;
+  linkedin?: string;
   colorado_portfolio?: string[];
   description: string;
   sources: string[];
@@ -195,6 +196,22 @@ export function validateHttpsUrl(raw: string, field: string): URL {
   return parsed;
 }
 
+export function validateLinkedinUrl(raw: string, field: string): URL {
+  let parsed: URL;
+  try {
+    parsed = new URL(raw);
+  } catch {
+    throw new Error(`${field} is not a valid URL: ${raw}`);
+  }
+  if (parsed.protocol !== "https:") throw new Error(`${field} must use HTTPS: ${raw}`);
+  if (raw.includes("@")) throw new Error(`${field} must never contain email addresses`);
+  const host = normalizeHost(parsed.hostname);
+  if (host !== "linkedin.com" || !/^\/in\/[^/?#]+/.test(parsed.pathname)) {
+    throw new Error(`${field} must be an https://www.linkedin.com/in/... profile URL: ${raw}`);
+  }
+  return parsed;
+}
+
 export function hostPathKey(parsed: URL): string {
   const host = normalizeHost(parsed.hostname);
   const path = parsed.pathname.replace(/\/+$/, "") || "/";
@@ -242,6 +259,9 @@ export function validateAngels(angels: readonly AngelRecord[], edition: Director
     for (const src of a.sources) {
       validateHttpsUrl(src, `${a.id}.sources`);
     }
+    if (a.linkedin !== undefined) {
+      validateLinkedinUrl(a.linkedin, `${a.id}.linkedin`);
+    }
   }
 
   if (edition.kind === "honorees" && edition.entries.some((e) => e.rank !== undefined)) {
@@ -281,6 +301,7 @@ export function loadRepoData(root: string): { angels: AngelRecord[]; edition: Di
       sectors: Array.isArray(parsed.sectors) ? parsed.sectors : [],
       ...(typeof parsed.role_headline === "string" ? { role_headline: parsed.role_headline } : {}),
       ...(typeof parsed.firm_affiliation === "string" ? { firm_affiliation: parsed.firm_affiliation } : {}),
+      ...(typeof parsed.linkedin === "string" ? { linkedin: parsed.linkedin } : {}),
       ...(Array.isArray(parsed.colorado_portfolio) ? { colorado_portfolio: parsed.colorado_portfolio } : {}),
       description: String(parsed.description ?? ""),
       sources: Array.isArray(parsed.sources) ? parsed.sources : [],
@@ -342,6 +363,7 @@ export function runSelfTest(): void {
     stages: ["pre-seed", "seed"],
     check_size: "25k-50k",
     sectors: ["Software"],
+    linkedin: "https://www.linkedin.com/in/alex-example/",
     description: "Colorado founder investing personally in early software teams.",
     sources: ["https://example.org/team/alex", "https://www.sec.gov/Archives/edgar/data/1/test.xml"],
   };
@@ -376,7 +398,15 @@ export function runSelfTest(): void {
     () => validateAngels([a1], { ...ed, entries: [{ angel: "alex-example", rank: 1 }] }),
     /unranked/,
   );
-  console.log("validate_and_build.ts --self-test passed (5 assertions).");
+  assert.throws(
+    () => validateAngels([{ ...a1, linkedin: "https://www.linkedin.com/company/example" }], { ...ed, entries: [{ angel: "alex-example" }] }),
+    /linkedin\.com\/in/,
+  );
+  assert.throws(
+    () => validateAngels([{ ...a1, linkedin: "https://example.org/in/alex-example" }], { ...ed, entries: [{ angel: "alex-example" }] }),
+    /linkedin\.com\/in/,
+  );
+  console.log("validate_and_build.ts --self-test passed (7 assertions).");
 }
 
 function main(argv: string[]): void {
