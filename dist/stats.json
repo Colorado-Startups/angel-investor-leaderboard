@@ -1,0 +1,23 @@
+{
+  "edition": "2026-directory",
+  "kind": "honorees",
+  "total": 31,
+  "by_region": {
+    "elsewhere": 2,
+    "fusion-canyon": 1,
+    "photon-mountain": 24,
+    "space-peak": 1,
+    "therma-caldera": 3
+  },
+  "by_stage": {
+    "growth-late": 1,
+    "pre-seed": 23,
+    "seed": 31,
+    "series-a": 8
+  },
+  "tracks": [
+    "personal-capital-deployed",
+    "impact-karma"
+  ],
+  "impact_karma_status": "collecting"
+}

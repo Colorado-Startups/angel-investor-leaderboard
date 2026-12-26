@@ -1,0 +1,12 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Colorado-Startups/angel-investor-leaderboard",
+  "description": "Read-only Colorado Angel Investor Leaderboard directory and World Impact Karma served via Leaderbeard MCP.",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://coloradostartups.org/mcp/leaderbeard"
+    }
+  ]
+}
