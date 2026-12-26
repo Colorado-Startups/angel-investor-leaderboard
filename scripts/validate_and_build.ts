@@ -214,7 +214,7 @@ export function validateAngels(angels: readonly AngelRecord[], edition: Director
     if (a.name.includes("@") || a.description.includes("@")) throw new Error(`${a.id} must never contain email addresses`);
 
     const siteUrl = validateHttpsUrl(a.website, `${a.id}.website`);
-    const personPageKey = `${a.name.trim().toLowerCase()}|${hostPathKey(siteUrl)}`;
+    const personPageKey = `${a.name.trim().replace(/\s+/g, " ").toLowerCase()}|${hostPathKey(siteUrl)}`;
     if (seenPersonPages.has(personPageKey)) {
       throw new Error(`Duplicate person+website host+path across angels: ${personPageKey}`);
     }

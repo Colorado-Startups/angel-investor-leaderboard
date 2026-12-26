@@ -13,7 +13,15 @@ export default {
     if (url.pathname === "/impact-karma.json") return Response.json(karmaSeed);
     if (url.pathname === "/mcp" || url.pathname === "/mcp/leaderbeard") {
       if (request.method !== "POST") return new Response("Method Not Allowed", { status: 405 });
-      const msg = (await request.json()) as { id?: unknown; method?: string; params?: Record<string, unknown> };
+      let msg: { id?: unknown; method?: string; params?: Record<string, unknown> };
+      try {
+        msg = (await request.json()) as { id?: unknown; method?: string; params?: Record<string, unknown> };
+      } catch (err) {
+        return Response.json(
+          { jsonrpc: "2.0", id: null, error: { code: -32700, message: `Parse error: ${String(err)}` } },
+          { status: 400 },
+        );
+      }
       return Response.json(createAngelMcpCore(angelsBundle, karmaSeed).handle(msg));
     }
     return Response.json({

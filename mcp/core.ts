@@ -68,11 +68,16 @@ export function createAngelMcpCore(bundle: AngelBundle, karma: KarmaSeed) {
     handle(msg: { id?: unknown; method?: string; params?: Record<string, unknown> }) {
       const id = msg.id ?? null;
       if (msg.method === "initialize" || msg.method === "server/discover") {
+        const requested = String(msg.params?.protocolVersion ?? "");
+        const protocolVersion =
+          msg.method === "initialize" && (SUPPORTED_PROTOCOL_VERSIONS as readonly string[]).includes(requested)
+            ? requested
+            : SUPPORTED_PROTOCOL_VERSIONS[0];
         return {
           jsonrpc: "2.0",
           id,
           result: {
-            protocolVersion: SUPPORTED_PROTOCOL_VERSIONS[0],
+            protocolVersion,
             serverInfo: SERVER_INFO,
             capabilities: { tools: {} },
             instructions: DISCLOSURE,
