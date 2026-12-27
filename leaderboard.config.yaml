@@ -32,23 +32,23 @@ karma:
   verifiedSessionFastPath: true
   criteria:
     - id: founder_friendliness
-      label: "Founder Friendliness & Fair Terms"
+      label: "First-Check Conviction & Fair Terms"
       weight: 0.20
     - id: decision_speed
-      label: "Speed & Clarity of Decisions"
+      label: "Quick, Clean Check"
       weight: 0.15
     - id: hands_on_help
-      label: "Hands-On Help & Warm Intros"
+      label: "Speed-Dial Intros"
       weight: 0.15
     - id: world_impact
-      label: "World Impact, Goodwill & Ecosystem Benefit"
+      label: "Good-Karma Human"
       weight: 0.15
     - id: domain_operator_insight
-      label: "Domain & Operator Insight"
+      label: "Scar-Tissue Wisdom"
       weight: 0.15
     - id: follow_on_network
-      label: "Co-Investor & Follow-On Network"
+      label: "Co-Investor Pull"
       weight: 0.10
     - id: communication_trust
-      label: "Communication, Candor & Trust"
+      label: "Zero-Ego Candor"
       weight: 0.10
