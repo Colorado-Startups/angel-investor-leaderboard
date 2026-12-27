@@ -40,20 +40,20 @@
       "member_quest_id": "karma_angel_investors",
       "rate_url": "https://coloradostartups.org/angel-investors/rate/#rate-karma",
       "criteria": [
-        { "id": "founder_friendliness", "label": "Founder Friendliness & Fair Terms", "weight": 0.2 },
-        { "id": "decision_speed", "label": "Speed & Clarity of Decisions", "weight": 0.15 },
-        { "id": "hands_on_help", "label": "Hands-On Help & Warm Intros", "weight": 0.15 },
-        { "id": "world_impact", "label": "World Impact, Goodwill & Ecosystem Benefit", "weight": 0.15 },
-        { "id": "domain_operator_insight", "label": "Domain & Operator Insight", "weight": 0.15 },
-        { "id": "follow_on_network", "label": "Co-Investor & Follow-On Network", "weight": 0.1 },
-        { "id": "communication_trust", "label": "Communication, Candor & Trust", "weight": 0.1 }
+        { "id": "founder_friendliness", "label": "First-Check Conviction & Fair Terms", "weight": 0.2, "low_anchor": "Heavy strings attached", "high_anchor": "Simple SAFE, pure belief" },
+        { "id": "decision_speed", "label": "Quick, Clean Check", "weight": 0.15, "low_anchor": "Endless coffee chats", "high_anchor": "Decides fast, wires on time" },
+        { "id": "hands_on_help", "label": "Speed-Dial Intros", "weight": 0.15, "low_anchor": "All talk, no intros", "high_anchor": "Unlocks customers in one text" },
+        { "id": "world_impact", "label": "Good-Karma Human", "weight": 0.15, "low_anchor": "Extractive vibe", "high_anchor": "Pays it forward everywhere" },
+        { "id": "domain_operator_insight", "label": "Scar-Tissue Wisdom", "weight": 0.15, "low_anchor": "Backseat driver", "high_anchor": "Real operator playbook" },
+        { "id": "follow_on_network", "label": "Co-Investor Pull", "weight": 0.1, "low_anchor": "Solo dead end", "high_anchor": "Rallies top angels and seeds" },
+        { "id": "communication_trust", "label": "Zero-Ego Candor", "weight": 0.1, "low_anchor": "High-maintenance ego", "high_anchor": "Low drama, high trust" }
       ],
       "tiers": [
-        { "id": "peak-backer", "label": "Peak Backer", "min": 4.3, "max": 5.0, "tone": "positive", "public_default": true },
-        { "id": "basecamp-ally", "label": "Basecamp Ally", "min": 3.6, "max": 4.29, "tone": "positive", "public_default": true },
-        { "id": "trail-partner", "label": "Trail Partner", "min": 2.8, "max": 3.59, "tone": "neutral", "public_default": true },
-        { "id": "rocky-path", "label": "Rocky Path", "min": 2.0, "max": 2.79, "tone": "caution", "public_default": false },
-        { "id": "greedy-goblin", "label": "Greedy Goblin", "min": 1.0, "max": 1.99, "tone": "caution", "public_default": false }
+        { "id": "peak-backer", "label": "Angel Titan", "mascot": "titan", "min": 4.3, "max": 5.0, "tone": "positive", "public_default": true },
+        { "id": "basecamp-ally", "label": "First-Check Dwarf", "mascot": "dwarf", "min": 3.6, "max": 4.29, "tone": "positive", "public_default": true },
+        { "id": "trail-partner", "label": "Seed Gnome", "mascot": "gnome", "min": 2.8, "max": 3.59, "tone": "neutral", "public_default": true },
+        { "id": "rocky-path", "label": "Flaky Gremlin", "mascot": "gremlin", "min": 2.0, "max": 2.79, "tone": "caution", "public_default": false },
+        { "id": "greedy-goblin", "label": "Ghost Goblin", "mascot": "goblin", "min": 1.0, "max": 1.99, "tone": "caution", "public_default": false }
       ]
     }
   ]
