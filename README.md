@@ -15,7 +15,7 @@ flowchart LR
 | Track | Measure | Publication rule |
 | --- | --- | --- |
 | Past-Year Verified Personal Capital Invested (`$`) | Verified past-year USD personally invested into Colorado-headquartered companies. Out-of-state checks are excluded. | March private D1 form, Paul verifies, early April banded ranges (`Under $25K`, `$25K to $100K`, `$100K to $250K`, `$250K to $1M`, `$1M+`). Raw figures purge 90 days post-publish (`180` days unclaimed sweep). |
-| World Impact Karma | Seven founder criteria rated 1 to 5. | Verified Colorado Startups account required plus Turnstile. Bayesian `C = 3.0`, `m = 10`, `24`-month half-life decay, `N >= 5` public quorum, `top-public` 5-tier rubric (`Peak Backer` to `Greedy Goblin`). Anchor: `#rate-karma` (`karma-angel-investors` / `karma_angel_investors`). |
+| World Impact Karma | Seven founder criteria rated 1 to 5. | Verified Colorado Startups account required plus Turnstile. Bayesian `C = 3.0`, `m = 10`, `24`-month half-life decay, `N >= 5` public quorum, `top-public` 5-tier rubric (`Angel Titan` to `Ghost Goblin`). Anchor: `#rate-karma` (`karma-angel-investors` / `karma_angel_investors`). |
 
 ## Scope Split: Angel Investors vs. Investment Firms
 

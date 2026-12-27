@@ -7,11 +7,11 @@ export const DECAY_HALF_LIFE_MONTHS = 24;
 export const RAW_PROOF_PURGE_DAYS = 90;
 
 export const KARMA_TIERS = [
-  { id: "peak-backer", label: "Summit Angel", min: 4.3, max: 5.0, tone: "positive", publicDefault: true },
-  { id: "basecamp-ally", label: "First-Check Ally", min: 3.6, max: 4.29, tone: "positive", publicDefault: true },
-  { id: "trail-partner", label: "Trail Angel", min: 2.8, max: 3.59, tone: "neutral", publicDefault: true },
-  { id: "rocky-path", label: "Rocky Check", min: 2.0, max: 2.79, tone: "caution", publicDefault: false },
-  { id: "greedy-goblin", label: "Ghost Angel", min: 1.0, max: 1.99, tone: "caution", publicDefault: false },
+  { id: "peak-backer", label: "Angel Titan", mascot: "titan", min: 4.3, max: 5.0, tone: "positive", publicDefault: true },
+  { id: "basecamp-ally", label: "First-Check Dwarf", mascot: "dwarf", min: 3.6, max: 4.29, tone: "positive", publicDefault: true },
+  { id: "trail-partner", label: "Seed Gnome", mascot: "gnome", min: 2.8, max: 3.59, tone: "neutral", publicDefault: true },
+  { id: "rocky-path", label: "Flaky Gremlin", mascot: "gremlin", min: 2.0, max: 2.79, tone: "caution", publicDefault: false },
+  { id: "greedy-goblin", label: "Ghost Goblin", mascot: "goblin", min: 1.0, max: 1.99, tone: "caution", publicDefault: false },
 ] as const;
 
 export function formatPersonalCapitalRange(amountUsd: number): string {

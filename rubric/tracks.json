@@ -49,11 +49,11 @@
         { "id": "communication_trust", "label": "Zero-Ego Candor", "weight": 0.1, "low_anchor": "High-maintenance ego", "high_anchor": "Low drama, high trust" }
       ],
       "tiers": [
-        { "id": "peak-backer", "label": "Summit Angel", "min": 4.3, "max": 5.0, "tone": "positive", "public_default": true },
-        { "id": "basecamp-ally", "label": "First-Check Ally", "min": 3.6, "max": 4.29, "tone": "positive", "public_default": true },
-        { "id": "trail-partner", "label": "Trail Angel", "min": 2.8, "max": 3.59, "tone": "neutral", "public_default": true },
-        { "id": "rocky-path", "label": "Rocky Check", "min": 2.0, "max": 2.79, "tone": "caution", "public_default": false },
-        { "id": "greedy-goblin", "label": "Ghost Angel", "min": 1.0, "max": 1.99, "tone": "caution", "public_default": false }
+        { "id": "peak-backer", "label": "Angel Titan", "mascot": "titan", "min": 4.3, "max": 5.0, "tone": "positive", "public_default": true },
+        { "id": "basecamp-ally", "label": "First-Check Dwarf", "mascot": "dwarf", "min": 3.6, "max": 4.29, "tone": "positive", "public_default": true },
+        { "id": "trail-partner", "label": "Seed Gnome", "mascot": "gnome", "min": 2.8, "max": 3.59, "tone": "neutral", "public_default": true },
+        { "id": "rocky-path", "label": "Flaky Gremlin", "mascot": "gremlin", "min": 2.0, "max": 2.79, "tone": "caution", "public_default": false },
+        { "id": "greedy-goblin", "label": "Ghost Goblin", "mascot": "goblin", "min": 1.0, "max": 1.99, "tone": "caution", "public_default": false }
       ]
     }
   ]
