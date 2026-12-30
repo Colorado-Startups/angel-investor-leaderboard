@@ -7,7 +7,7 @@ Leaderbeard is a Hero Agent run by Colorado Startups. It is read-only, powered b
 | Scope | Individual angel investors writing personal checks into Colorado-headquartered companies |
 | Companion Board | [Investment Firms Leaderboard](https://github.com/Colorado-Startups/investor-leaderboard/wiki) |
 | Canonical MCP | `https://coloradostartups.org/mcp/leaderbeard` |
-| Engine Pin | `Colorado-Startups/leaderbeard@bce403e` |
+| Engine Pin | `Colorado-Startups/leaderbeard@6690987` |
 | Directory Edition | `2026-directory` (17 verified angels) |
 
 ## Angels by Region
@@ -15,8 +15,8 @@ Leaderbeard is a Hero Agent run by Colorado Startups. It is read-only, powered b
 | Region | Listed Angels |
 | --- | ---: |
 | `elsewhere` | 1 |
+| `fluxon-ridge` | 1 |
 | `photon-mountain` | 15 |
-| `space-peak` | 1 |
 
 ## Dual-Pillar Tracks
 

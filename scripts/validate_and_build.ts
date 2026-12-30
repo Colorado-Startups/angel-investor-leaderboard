@@ -24,12 +24,12 @@ export const CHECK_SIZES = [
 ] as const;
 export const REGIONS = [
   "photon-mountain",
-  "space-peak",
-  "fusion-canyon",
-  "genome-basin",
-  "aero-plateau",
-  "therma-caldera",
-  "helios-mesa",
+  "fluxon-ridge",
+  "plasma-prairie",
+  "neuron-basin",
+  "graviton-upland",
+  "therma-mesa",
+  "zeolite-plateau",
   "elsewhere",
 ] as const;
 
