@@ -8,7 +8,7 @@
 | Privacy | Zero personal email addresses, phone numbers, home addresses, raw deal sheets, or key values in git. Use `example.com` or `*.invalid` domains in tests only. |
 | Writing | Visuals first. Plain, direct English. Zero em dashes or spaced en dashes. Spell out Colorado in prose. Use `rate`, `rating`, `rater`, and `nominate` terminology. |
 | Core-Register UI | Core-register UI only with zero keeper art beside angel profiles. |
-| Disclosure | Leaderbeard is an AI-powered Hero Agent run by Colorado Startups wherever it appears (Brand Decision 147, [`Colorado-Startups/brand@v5.11.0`](https://github.com/Colorado-Startups/brand/releases/tag/v5.11.0)). |
+| Disclosure | Leaderbeard is an AI-powered Hero Agent run by Colorado Startups wherever it appears (Brand Decisions 147 and 151 to 154, [`Colorado-Startups/brand@v6.1.0`](https://github.com/Colorado-Startups/brand/releases/tag/v6.1.0)). |
 | Engine Pin | Pin upstream `Colorado-Startups/leaderbeard` via `product.lock`, `.github/workflows/bump.yml`, and `leaderboard.config.yaml`. |
 | Checks | Run `npx tsc --noEmit`, `node tools/checks.ts --self-test`, `node tools/checks.ts`, `node scripts/validate_and_build.ts --self-test`, `node scripts/validate_and_build.ts --check`, `node scripts/generate_wiki.ts --check`, and `node --test scripts/test_angels.ts mcp/test-stdio.ts worker/test/worker.test.ts`. |
 | Shipping | Branch from `main`, sign off commits (`git commit -s`), open a draft PR, disclose agent help, and never push `main` or merge your own PR. |
